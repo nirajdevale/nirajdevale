@@ -216,6 +216,17 @@
     .roadmap-items { padding: 1rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
     .ri { padding: 0.2rem 0.6rem; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; font-size: 0.75rem; color: var(--text-muted); }
 
+    /* FIGMA EMBED FRAMES */
+    .proto-frame { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 10; min-height: 320px; margin: 0.75rem 0 0.5rem; }
+    .proto-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .proto-placeholder { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 2rem; background: linear-gradient(160deg, #1E293B 0%, #162032 100%); }
+    .proto-placeholder-icon { width: 44px; height: 44px; border-radius: 10px; border: 1px dashed rgba(16,185,129,0.45); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 1.25rem; }
+    .proto-placeholder-title { font-size: 0.95rem; font-weight: 700; color: var(--text); }
+    .proto-placeholder-text { font-size: 0.8rem; color: var(--text-muted); max-width: 360px; line-height: 1.5; }
+    .proto-open { display: inline-block; font-size: 0.8rem; font-weight: 600; color: var(--accent); text-decoration: none; margin-bottom: 0.75rem; }
+    .proto-open:hover { text-decoration: underline; }
+    .proto-open[hidden] { display: none; }
+
     /* RISK TABLE COLORS */
     .risk-p { color: #FCA5A5; }
     .risk-t { color: #BAE6FD; }
@@ -263,12 +274,12 @@
       <li><a href="#stories" class="toc-link"><span class="toc-num">04</span><span class="toc-text">User Stories</span></a></li>
       <li><a href="#prd" class="toc-link"><span class="toc-num">05</span><span class="toc-text">PRD</span></a></li>
       <li><a href="#flows" class="toc-link"><span class="toc-num">06</span><span class="toc-text">User Flow Diagrams</span></a></li>
-      <li><a href="#architecture" class="toc-link"><span class="toc-num">07</span><span class="toc-text">System Architecture</span></a></li>
-      <li><a href="#techspecs" class="toc-link"><span class="toc-num">08</span><span class="toc-text">Technical Specifications</span></a></li>
-      <li><a href="#roadmap" class="toc-link"><span class="toc-num">09</span><span class="toc-text">Roadmap</span></a></li>
-      <li><a href="#kpis" class="toc-link"><span class="toc-num">10</span><span class="toc-text">KPIs</span></a></li>
-      <li><a href="#risks" class="toc-link"><span class="toc-num">11</span><span class="toc-text">Risk Register</span></a></li>
-      <li><a href="#mvp" class="toc-link"><span class="toc-num">12</span><span class="toc-text">MVP Release Notes</span></a></li>
+      <li><a href="#architecture" class="toc-link"><span class="toc-num">08</span><span class="toc-text">System Architecture</span></a></li>
+      <li><a href="#techspecs" class="toc-link"><span class="toc-num">09</span><span class="toc-text">Technical Specifications</span></a></li>
+      <li><a href="#roadmap" class="toc-link"><span class="toc-num">10</span><span class="toc-text">Roadmap</span></a></li>
+      <li><a href="#kpis" class="toc-link"><span class="toc-num">11</span><span class="toc-text">KPIs</span></a></li>
+      <li><a href="#risks" class="toc-link"><span class="toc-num">12</span><span class="toc-text">Risk Register</span></a></li>
+      <li><a href="#mvp" class="toc-link"><span class="toc-num">13</span><span class="toc-text">MVP Release Notes</span></a></li>
     </ul>
   </div>
 </aside>
@@ -291,12 +302,12 @@
     <div class="cs-hero">
       <div class="eyebrow">Conceptual Product Framework · Full Case Study</div>
       <h1 class="cs-hero-title">Next-Gen Retirement Services Fiduciary Platform</h1>
-      <p class="cs-hero-desc">An end-to-end product execution framework covering market study, PRD, user flows, architecture, regulatory integration, technical specifications, and MVP launch planning for a multi-tenant fiduciary platform serving recordkeepers, advisors and fiduciaries. </p>
+      <p class="cs-hero-desc">An end-to-end product execution framework covering market study, PRD, user flows, wireframes and prototype, architecture, regulatory integration, technical specifications, and MVP launch planning for a multi-tenant fiduciary platform serving recordkeepers, advisors and fiduciaries. </p>
       <div class="meta-row">
         <span class="meta-pill">Domain: Retirement / FinTech</span>
         <span class="meta-pill">Tenants: Recordkeepers · Advisors . Fiduciary</span>
         <span class="meta-pill">Regulatory: ERISA · SECURE 2.0</span>
-        <span class="meta-pill">Type: Conceptual PM Execution</span>
+        <span class="meta-pill">Type: Conceptual Product Framework</span>
       </div>
     </div>
 
@@ -600,9 +611,9 @@
       </div>
     </div>
 
-    <!-- 07 ARCHITECTURE -->
+    <!-- 08 ARCHITECTURE -->
     <div class="cs-section" id="architecture">
-      <div class="sec-label">07</div>
+      <div class="sec-label">08</div>
       <h2 class="sec-title">System Architecture</h2>
       <p class="prose">The platform is built on a microservices-based, event-driven architecture deployed on AWS. It uses an API Gateway layer, an event streaming backbone for operational workflows, a compliance rules engine, an AI services layer for intelligent querying and investigation, and a secure multi-tenant data layer — all connected through a central event bus that drives real-time processing across validation, reconciliation, compliance, and audit workflows.</p>
       <div class="card">
@@ -640,9 +651,9 @@
       </div>
     </div>
 
-    <!-- 08 TECH SPECS -->
+    <!-- 09 TECH SPECS -->
     <div class="cs-section" id="techspecs">
-      <div class="sec-label">08</div>
+      <div class="sec-label">09</div>
       <h2 class="sec-title">Technical Specifications</h2>
 
       <h4>Technology Stack</h4>
@@ -694,9 +705,9 @@
       </div>
     </div>
 
-    <!-- 09 ROADMAP -->
+    <!-- 10 ROADMAP -->
     <div class="cs-section" id="roadmap">
-      <div class="sec-label">09</div>
+      <div class="sec-label">10</div>
       <h2 class="sec-title">Feature Prioritization Roadmap</h2>
       <div class="roadmap">
         <div class="roadmap-row">
@@ -714,9 +725,9 @@
       </div>
     </div>
 
-    <!-- 10 KPIs -->
+    <!-- 11 KPIs -->
     <div class="cs-section" id="kpis">
-      <div class="sec-label">10</div>
+      <div class="sec-label">11</div>
       <h2 class="sec-title">Core KPIs</h2>
       <table>
         <thead><tr><th>KPI</th><th>Target (Post-MVP)</th><th>Measurement</th></tr></thead>
@@ -733,9 +744,9 @@
       </table>
     </div>
 
-    <!-- 11 RISKS -->
+    <!-- 12 RISKS -->
     <div class="cs-section" id="risks">
-      <div class="sec-label">11</div>
+      <div class="sec-label">12</div>
       <h2 class="sec-title">Risk Register</h2>
       <table>
         <thead><tr><th>Category</th><th>Risk</th><th>Likelihood</th><th>Impact</th><th>Mitigation</th></tr></thead>
@@ -786,9 +797,9 @@
       </table>
     </div>
 
-    <!-- 12 MVP RELEASE NOTES -->
+    <!-- 13 MVP RELEASE NOTES -->
     <div class="cs-section" id="mvp">
-      <div class="sec-label">12</div>
+      <div class="sec-label">13</div>
       <h2 class="sec-title">MVP Release Notes — Phase 1</h2>
       <div class="card">
         <div class="card-title" style="font-family:var(--mono);color:var(--accent);">v1.0.0 — Platform Launch</div>
@@ -838,6 +849,31 @@
 </footer>
 
 <script>
+  // ============================================================
+  //  FIGMA EMBEDS — paste your Figma share links between the quotes.
+  //  In Figma: Share → set to "Anyone with the link can view" → Copy link.
+  //  Leave a link empty ("") and that box keeps its "coming soon" placeholder.
+  // ============================================================
+  const FIGMA_LINKS = {
+    wireframes: "",   // e.g. "https://www.figma.com/design/XXXXXXXX/Wireframes?node-id=0-1"
+    prototype:  ""    // e.g. "https://www.figma.com/proto/XXXXXXXX/Prototype?node-id=0-1"
+  };
+
+  document.querySelectorAll('.proto-frame').forEach(function (frame) {
+    var key = frame.dataset.figma;
+    var link = (FIGMA_LINKS[key] || '').trim();
+    if (!link) return;
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.figma.com/embed?embed_host=share&url=' + encodeURIComponent(link);
+    iframe.title = key === 'prototype' ? 'Interactive prototype' : 'Wireframes';
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.setAttribute('loading', 'lazy');
+    frame.innerHTML = '';
+    frame.appendChild(iframe);
+    var open = document.querySelector('[data-figma-link="' + key + '"]');
+    if (open) { open.href = link; open.hidden = false; }
+  });
+
   const sections = document.querySelectorAll('.cs-section[id]');
   const tocLinks = document.querySelectorAll('.toc-link');
 
