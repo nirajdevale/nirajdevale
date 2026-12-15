@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Niraj Devale – Product Operations Analyst · Financial Services</title>
+  <title>Niraj Devale – Senior Operations Analyst · Wealth &amp; Retirement Technology</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -200,25 +200,21 @@
     .exp-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem; top: 0.15em; }
     .exp-badge { display: inline-block; padding: 0.2rem 0.6rem; background: rgba(251,191,36,0.1); border: 1px solid rgba(251,191,36,0.25); border-radius: 4px; font-size: 0.68rem; font-weight: 600; color: #FBBF24; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
 
-    /* PLATFORM THINKING */
-    #platform { padding: 6rem 5%; }
-    .platform-wrap { max-width: 960px; margin: 0 auto; }
-    .platform-inner { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 3rem; position: relative; overflow: hidden; }
-    .platform-inner::after { content: ''; position: absolute; bottom: -40px; right: -40px; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(16,185,129,0.07) 0%, transparent 70%); pointer-events: none; }
-    .platform-headline { font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; margin-bottom: 1.5rem; }
-    .platform-headline em { font-style: normal; color: var(--accent); }
-    .platform-body { font-size: 0.9375rem; color: #CBD5E1; line-height: 1.8; margin-bottom: 1rem; text-align: justify; }
-    .platform-body strong { color: var(--text); font-weight: 600; }
-    .platform-body .client-name { color: var(--accent-blue); font-weight: 600; }
-    .platform-layers { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
-    .layer-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
-    .layer-label { font-size: 0.68rem; font-family: var(--mono); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.75rem; }
-    .layer-label.human { color: var(--accent); }
-    .layer-label.ai { color: #A78BFA; }
-    .layer-items { display: flex; flex-direction: column; gap: 0.5rem; }
-    .layer-item { font-size: 0.82rem; color: #CBD5E1; line-height: 1.5; padding-left: 1rem; position: relative; }
-    .layer-item::before { content: '·'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-    .layer-item.ai-item::before { color: #A78BFA; }
+    /* EXPERIENCE EXTRAS */
+    .exp-group-label { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-blue); margin: 1.4rem 0 0.7rem; }
+    .exp-group-label:first-of-type { margin-top: 0.25rem; }
+    .exp-sub { border-top: 1px solid var(--border); margin-top: 1.75rem; padding-top: 1.5rem; }
+    .exp-sub .exp-role { font-size: 1rem; }
+
+    /* EDUCATION & INTERESTS */
+    #beyond { padding: 6rem 5%; }
+    .beyond-wrap { max-width: 1100px; margin: 0 auto; }
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+    .info-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: border-color 0.2s; }
+    .info-card:hover { border-color: rgba(16,185,129,0.4); }
+    .info-card-label { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+    .info-card-title { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 0.35rem; line-height: 1.35; }
+    .info-card-text { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
 
     /* CASE STUDY */
     #casestudy { background: var(--bg-card2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
@@ -263,7 +259,6 @@
       .about-photo-wrap { max-width: 280px; }
       .exp-grid { grid-template-columns: 1fr; }
       .glance-grid { grid-template-columns: 1fr 1fr; }
-      .platform-layers { grid-template-columns: 1fr; }
       .contact-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
@@ -281,11 +276,10 @@
   <ul class="nav-links">
     <li><a href="#about-section">About</a></li>
     <li><a href="#experience">Experience</a></li>
-    <li><a href="#platform">Platform Thinking</a></li>
     <li><a href="#casestudy">Case Study</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="Niraj-Devale-Resume.pdf" download class="nav-cta">↓ Download CV</a>
+  <a href="Niraj_Devale_Resume.pdf" download class="nav-cta">↓ Download CV</a>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
     <span></span><span></span><span></span>
   </button>
@@ -293,44 +287,42 @@
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about-section" onclick="closeMenu()">About</a>
   <a href="#experience" onclick="closeMenu()">Experience</a>
-  <a href="#platform" onclick="closeMenu()">Platform Thinking</a>
   <a href="#casestudy" onclick="closeMenu()">Case Study</a>
   <a href="#contact" onclick="closeMenu()">Contact</a>
-  <a href="Niraj-Devale-Resume.pdf" download style="color:#0F172A;background:var(--accent);padding:0.4rem 1rem;border-radius:6px;font-weight:700;">↓ Download CV</a>
+  <a href="Niraj_Devale_Resume.pdf" download style="color:#0F172A;background:var(--accent);padding:0.4rem 1rem;border-radius:6px;font-weight:700;">↓ Download CV</a>
 </div>
 
 <!-- HERO -->
 <section id="hero">
   <div class="hero-grid-bg"></div>
   <div class="hero-pulse"></div>
-  <div class="hero-eyebrow">Open to Global Hybrid Opportunities &nbsp;·&nbsp; Relocation Ready</div>
+  <div class="hero-eyebrow">Open to Global Roles &nbsp;·&nbsp; Relocation Ready &nbsp;·&nbsp; Visa Sponsorship Required</div>
   <h1 class="hero-name">Niraj Devale</h1>
-  <p class="hero-role">Product Operations Analyst · Financial Services</p>
+  <p class="hero-role">Senior Operations Analyst · Wealth &amp; Retirement Technology</p>
   <p class="hero-tagline">Morningstar Inc. · Mumbai</p>
   <p class="hero-summary">
-    Product Operations Analyst at Morningstar with a background in engineering and market research. Experienced in onboarding enterprise clients, authoring user stories, automating reporting pipelines, and managing operational workflows for investment and portfolio data across financial services.
-</p>
-</p>
+    Senior Operations Analyst at Morningstar with an engineering and market research background. I own production governance for wealth and retirement platforms, using SQL, AWS and AI tooling to keep client data reliable, automate reporting, and turn client needs into precise requirements.
+  </p>
   <div class="hero-tags">
-    <span class="tag-exp">2.5+ Years Experience</span>
-    <span class="tag">Product Operations</span>
-    <span class="tag">Workflow Automation</span>
-    <span class="tag">User Story Writing</span>
-    <span class="tag">Market Research</span>
-    <span class="tag">Data Analytics</span>
+    <span class="tag-exp">3+ Years Experience</span>
+    <span class="tag">Production Support &amp; RCA</span>
+    <span class="tag">Reporting &amp; Workflow Automation</span>
+    <span class="tag">SQL · Python · AWS</span>
+    <span class="tag">Requirements &amp; UAT</span>
+    <span class="tag">AI-Assisted Workflows</span>
   </div>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">80%</span>
-      <span class="hero-stat-label">Manual Effort Eliminated across 5 Scheduled Reporting Pipelines</span>
+      <span class="hero-stat-num">99%</span>
+      <span class="hero-stat-label">SLA Compliance across 50+ Reporting Cycles a Quarter, Quarter-End Peaks Included</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">$100B+</span>
+      <span class="hero-stat-label">Combined AUM across 4 Financial Institutions under My Production Governance</span>
     </div>
     <div class="hero-stat">
       <span class="hero-stat-num">25+</span>
-      <span class="hero-stat-label">AWS QuickSight Dashboards Built for Portfolio & Compliance Monitoring</span>
-    </div>
-    <div class="hero-stat">
-      <span class="hero-stat-num">100+</span>
-      <span class="hero-stat-label">Market Research Reports Delivered across 30+ Industries</span>
+      <span class="hero-stat-label">QuickSight Dashboards Built for Reconciliation, Trend Analysis &amp; Fee Management</span>
     </div>
   </div>
 </section>
@@ -343,20 +335,20 @@
   </div>
   <div class="glance-grid reveal">
     <div class="glance-item">
-      <span class="glance-num">15+</span>
-      <span class="glance-desc">User stories authored for feature enhancements and reporting tools with complete UAT execution</span>
+      <span class="glance-num">60%</span>
+      <span class="glance-desc">Fewer repeat incidents (~20 to ~8 a month) by pairing every fix with a root-cause analysis and a resolution SOP</span>
     </div>
     <div class="glance-item">
-      <span class="glance-num">49.3%</span>
-      <span class="glance-desc">Reduction in annual operational effort through process streamlining, saving 448 hours per year across key workflows</span>
+      <span class="glance-num">49%</span>
+      <span class="glance-desc">Manual effort cut (~448 hours) by automating recurring client email reporting end to end</span>
     </div>
     <div class="glance-item">
-      <span class="glance-num">40%</span>
-      <span class="glance-desc">Reduction in research turnaround time achieved by building Python ETL data pipelines</span>
+      <span class="glance-num">65%</span>
+      <span class="glance-desc">Faster resolution of reconciliation queries with OPS GPT, used by 40+ internal users across teams</span>
     </div>
     <div class="glance-item">
-      <span class="glance-award">⭐ Q1 2025 Award</span>
-      <span class="glance-desc" style="margin-top:0.35rem;"><strong style="color:var(--text)">"Star of the Quarter"</strong> at Morningstar for rapid cross-functional delivery in the first quarter</span>
+      <span class="glance-award">⭐ Q1 2025 &amp; Q3 2026</span>
+      <span class="glance-desc" style="margin-top:0.35rem;"><strong style="color:var(--text)">"Star of the Quarter"</strong> twice at Morningstar for cross-team impact, reducing bottlenecks and streamlining operations</span>
     </div>
   </div>
 </section>
@@ -369,31 +361,70 @@
       <h2 class="section-title">About Me</h2>
       <div class="section-divider"></div>
       <div class="about-bio">
-        <p>I work at the intersection of financial services operations, product delivery, and data engineering. At Morningstar, I support enterprise wealth management and retirement clients by improving operational workflows across platform onboarding, due diligence reporting, data reconciliation, and compliance processes.</p>
-        <p>My work focuses on simplifying manual operations through automation and data-driven solutions. I have built reporting pipelines, developed validation frameworks to detect fund and fee discrepancies before client delivery, created analytics dashboards for compliance and portfolio monitoring, and integrated AI-assisted workflows that reduced investigation time from hours to minutes while improving overall operational efficiency.</p>
+        <p>I'm a Senior Operations Analyst at Morningstar, working at the intersection of financial-services operations, data and product delivery. I own production governance for four financial institutions with $100B+ in combined AUM — including <span class="inline-client">UBS</span>, <span class="inline-client">Raymond James</span> and <span class="inline-client">Empower</span> — coordinating global teams across time zones and working closely with our US teams on wealth and retirement (401k) platforms.</p>
+        <p>Day to day, that means monitoring data and reporting pipelines, tracing failures to root cause with developers, reconciling fund and plan data, and working directly with clients and advisors on issues and on improvements to their user journeys. I have onboarded 7 client products from implementation to go-live, validated 40+ releases through UAT and production, and built the automation, dashboards and AI assistants (OPS GPT, Ops Buddy, Copilot agents) that cut manual effort and speed up investigations.</p>
+        <p>My electronics engineering and market research background keeps me comfortable on both the technical and the business side. Outside work, I'm learning German (advanced A2, B1 exam next) and investing personally in ETFs, mutual funds and stocks. I'm open to relocating, with visa sponsorship, for roles across fintech, wealth and retirement technology.</p>
       </div>
     </div>
-    <div class="about-photo">
-  <img src="niraj portfolio.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;" />
-</div>
+    <div class="about-photo-wrap reveal" style="transition-delay:0.15s;">
+      <div class="about-photo" style="position:relative;">
+        <div class="about-photo-placeholder">
+          <div class="about-photo-initials">ND</div>
+          <div class="about-photo-name">NIRAJ DEVALE</div>
+        </div>
+        <img src="niraj portfolio.jpg" alt="Niraj Devale" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;" onerror="this.remove()" />
+      </div>
     </div>
   </div>
   <div class="skills-strip reveal">
+    <div class="skills-strip-label">Skills</div>
     <div class="skills-strip-row">
-      <span class="skill-chip">Event Driven Architecture</span>
-      <span class="skill-chip">Feature Enhancement Planning</span>
+      <span class="skill-chip">Production Support</span>
+      <span class="skill-chip">Incident &amp; Problem Management</span>
+      <span class="skill-chip">Root Cause Analysis</span>
+      <span class="skill-chip">SLA Management</span>
+      <span class="skill-chip">Release Management</span>
+      <span class="skill-chip">Due Diligence</span>
+      <span class="skill-chip">Requirements Gathering</span>
+      <span class="skill-chip">PRD</span>
+      <span class="skill-chip">User Stories</span>
+      <span class="skill-chip">Acceptance Criteria</span>
+      <span class="skill-chip">Backlog Prioritization</span>
+      <span class="skill-chip">UAT</span>
+      <span class="skill-chip">Agile</span>
       <span class="skill-chip">Market Research</span>
-      <span class="skill-chip">QA / UAT Testing</span>
-      <span class="skill-chip">Agile / Scrum</span>
-      <span class="skill-chip">Jira / Confluence</span>
-      <span class="skill-chip">AWS Bedrock / Claude</span>
+      <span class="skill-chip">Figma (Wireframing &amp; Prototyping)</span>
+      <span class="skill-chip">Jira</span>
+      <span class="skill-chip">Confluence</span>
+      <span class="skill-chip">Asana</span>
+      <span class="skill-chip">Salesforce</span>
+      <span class="skill-chip">Harness</span>
+      <span class="skill-chip">Morningstar Direct</span>
+      <span class="skill-chip">Wealth &amp; Retirement (401k)</span>
+      <span class="skill-chip">Fund Reconciliation</span>
+      <span class="skill-chip">Compliance Reporting</span>
       <span class="skill-chip blue">SQL</span>
       <span class="skill-chip blue">Python</span>
+      <span class="skill-chip blue">Excel</span>
       <span class="skill-chip blue">AWS QuickSight</span>
-      <span class="skill-chip blue">BI Tools</span>
-      <span class="skill-chip blue">ETL Pipelines</span>
+      <span class="skill-chip blue">Tableau</span>
+      <span class="skill-chip blue">Power BI</span>
       <span class="skill-chip blue">Data Reconciliation</span>
-      <span class="skill-chip purple">AI-powered Querying</span>
+      <span class="skill-chip blue">ETL Pipelines</span>
+      <span class="skill-chip blue">Amazon S3</span>
+      <span class="skill-chip blue">AWS CloudWatch</span>
+      <span class="skill-chip blue">Splunk</span>
+      <span class="skill-chip blue">AWS Lambda</span>
+      <span class="skill-chip blue">AWS Bedrock</span>
+      <span class="skill-chip blue">Log Analysis &amp; Monitoring</span>
+      <span class="skill-chip blue">API Integration</span>
+      <span class="skill-chip blue">Postman</span>
+      <span class="skill-chip blue">SendGrid</span>
+      <span class="skill-chip purple">Amazon Quick Suite</span>
+      <span class="skill-chip purple">LLM Agents</span>
+      <span class="skill-chip purple">Prompt Engineering</span>
+      <span class="skill-chip purple">Microsoft Copilot Agents</span>
+      <span class="skill-chip purple">Reporting Automation</span>
     </div>
   </div>
 </section>
@@ -406,61 +437,82 @@
   </div>
   <div class="exp-grid">
     <div class="exp-card reveal">
-      <div class="exp-badge">⭐ Star of the Quarter – Q1 2025</div>
-      <div class="exp-role">Product Operations Analyst</div>
+      <div class="exp-badge">⭐ Star of the Quarter – Q1 2025 &amp; Q3 2026</div>
+      <div class="exp-role">Senior Operations Analyst</div>
       <div class="exp-company">Morningstar Inc. · Mumbai</div>
       <div class="exp-meta">Dec 2024 – Present</div>
+
+      <div class="exp-group-label">Production &amp; Reliability</div>
       <ul class="exp-list">
-        <li>Led operational onboarding and product implementations for 7 clients, coordinating across product, compliance, engineering, and advisory teams.</li>
-        <li>Authored 15+ user stories and executed UAT across multiple production releases, improving feature quality before client-facing deployment.</li>
-        <li>Collaborated in automating 6 reporting workflows using Python, AWS Lambda, and SendGrid, eliminating repetitive manual reporting processes.</li>
-        <li>Built 25+ AWS QuickSight dashboards enabling self-service compliance, alert monitoring, and portfolio reporting while reducing ad-hoc operational requests.</li>
-        <li>Streamlined reporting, reconciliation, and due diligence workflows, reducing annual manual effort by 448 hours (49%) through automation and process optimization.</li>
-        <li>Developed an OPS GPT — an AI-powered chat agent combining SQL-driven data with multi-use-case analysis reducing issue investigation turnaround from hours to minutes.</li>
+        <li>Own production governance for 4 financial institutions with $100B+ combined AUM, coordinating global teams across time zones and working closely with US-based teams.</li>
+        <li>Sustained 99% SLA compliance across 50+ reporting cycles per quarter, quarter-end peaks included, meeting P1–P3 resolution targets through Jira, Salesforce and Asana.</li>
+        <li>Monitor data and reporting processes on Amazon S3, CloudWatch and Splunk, analyzing logs and job status and tracing failures to root cause with developers.</li>
+        <li>Cut repeat incidents from ~20 to ~8 a month (60%) by pairing every fix with an RCA and an SOP; built a knowledge base of common incidents and mentored 7+ analysts for full ownership transfer.</li>
+      </ul>
+
+      <div class="exp-group-label">Automation, Data &amp; AI</div>
+      <ul class="exp-list">
+        <li>Developed OPS GPT, a chat agent on Amazon Quick Suite for 40+ internal users, resolving reconciliation queries from backend datasets up to 65% faster; built Microsoft Copilot agents to reconcile and edit csv, xlsx and XML files for ad hoc processing jobs.</li>
+        <li>Shaped Ops Buddy, an LLM chatbot on AWS Bedrock embedded in the client platform — live for internal teams, client rollout in development — working with the architect, developers and management.</li>
+        <li>Automated recurring client email reporting end to end, owning architecture, templates and testing through release; combined automation cut ~448 hours (49%) of manual effort.</li>
+        <li>Built 25+ QuickSight dashboards for reconciliation, trend analysis, fund decisions and fee management (~80% fewer ad-hoc data requests), plus validation alerts that flag plan-fund data discrepancies.</li>
+      </ul>
+
+      <div class="exp-group-label">Delivery &amp; Clients</div>
+      <ul class="exp-list">
+        <li>Validated 40+ feature releases through UAT and production, managed backlog priorities with product and developers, and turned client requests into user stories with acceptance criteria.</li>
+        <li>Onboarded 7 client products from implementation to go-live: data collection, compliance and audit checks with legal, risk and compliance teams, configuration testing, consultant and team reviews, UAT, production testing and post-launch support.</li>
+        <li>Work directly with clients and advisors on issues and user-journey enhancements; led discovery for Column-Level Entitlement on the data lake platform, interviewing 15+ users and partnering with the product manager on the PRD (now in development).</li>
       </ul>
     </div>
+
     <div class="exp-card reveal" style="transition-delay:0.1s;">
       <div class="exp-role">Associate Research Analyst</div>
       <div class="exp-company">IndustryARC · Hyderabad</div>
       <div class="exp-meta">Oct 2023 – Nov 2024</div>
       <ul class="exp-list">
-        <li>Delivered 100+ market research reports across 30+ industries using TAM/SAM/SOM estimation, DCF modeling, competitive benchmarking, and financial forecasting — consistent sub-3-day turnaround.</li>
-        <li>Analyzed 1,500+ companies via Bloomberg, PitchBook, and Crunchbase to deliver valuation analysis and sector trend insights used by investment and strategy clients.</li>
-        <li>Built Python ETL pipelines for data ingestion and trend extraction across industries, reducing research turnaround time by 40%.</li>
+        <li>Delivered 100+ market research reports across 30+ industries using TAM/SAM/SOM estimation, DCF modeling and competitive benchmarking, on a consistent 5-day turnaround.</li>
+        <li>Built Python ETL pipelines for data ingestion and trend extraction across industries, cutting research turnaround time by 40%.</li>
       </ul>
+
+      <div class="exp-sub">
+        <div class="exp-role">Business Analyst</div>
+        <div class="exp-company">MedTourEasy · Delhi</div>
+        <div class="exp-meta">June 2023 – July 2023</div>
+        <ul class="exp-list">
+          <li>Analyzed U.S. healthcare datasets to identify trends and revenue drivers through segmentation and exploratory data analysis.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- PLATFORM THINKING -->
-<section id="platform">
-  <div class="platform-wrap">
-    <div class="section-label">Philosophy</div>
-    <h2 class="section-title">Platform Thinking</h2>
+<!-- EDUCATION & INTERESTS -->
+<section id="beyond">
+  <div class="beyond-wrap">
+    <div class="section-label">Beyond the Role</div>
+    <h2 class="section-title">Education &amp; Interests</h2>
     <div class="section-divider"></div>
-    <div class="platform-inner reveal">
-      <h3 class="platform-headline">Governing the Machine: <em>Human Logic</em> as the Foundation, AI as the Accelerator.</h3>
-      <p class="platform-body">My approach to automation or AI integration always starts with understanding the operational workflow — not the technology. Before introducing automation, I map the process end-to-end, identify bottlenecks, define ownership across operations, engineering, data, and compliance teams, and determine where human judgment is essential. Together, we establish business rules, validation thresholds, reconciliation logic, exception definitions, governance boundaries, and measurable success criteria. Only after the operational foundation is documented, reviewed, and agreed upon do I determine where automation or AI genuinely adds value — and where human oversight must remain.</p>
-      <p class="platform-body">Once the foundation is established, AI becomes an execution layer rather than the decision-maker. Every automated workflow is designed with clear guardrails, validation logic, and continuous testing to ensure reliability. This approach has been applied while supporting clients and is exactly how I'd approach feature scoping and prioritization as a PM.</p>
-      <div class="platform-layers">
-        <div class="layer-card">
-          <div class="layer-label human">Human Layer — What I Own</div>
-          <div class="layer-items">
-            <div class="layer-item">Map operational workflows and identify bottlenecks, dependencies, and failure points</div>
-            <div class="layer-item">Define business rules, validation thresholds, reconciliation logic, and governance standards</div>
-            <div class="layer-item">Author user stories, acceptance criteria, and testing scenarios</div>
-            <div class="layer-item">Own stakeholder communication, operational decisions, and continuous process improvements</div>
-          </div>
-        </div>
-        <div class="layer-card">
-          <div class="layer-label ai">AI Layer — What AI Executes</div>
-          <div class="layer-items">
-            <div class="layer-item ai-item">Retrieve operational data using predefined database queries</div>
-            <div class="layer-item ai-item">Detect anomalies, reconciliation breaks, and missing or inconsistent data</div>
-            <div class="layer-item ai-item">Validate reports against human-defined business rules and thresholds</div>
-            <div class="layer-item ai-item">Generate alerts, support analyst self-service, and accelerate issue triage at scale</div>
-          </div>
-        </div>
+    <div class="info-grid">
+      <div class="info-card reveal">
+        <div class="info-card-label">Education</div>
+        <div class="info-card-title">B.E. in Electronics &amp; Telecommunications</div>
+        <div class="info-card-text">University of Mumbai · Aug 2019 – May 2023</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:0.05s;">
+        <div class="info-card-label">Languages</div>
+        <div class="info-card-title">German — Advanced A2</div>
+        <div class="info-card-text">Completing the A2 course now, with the B1 course and exam next.</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:0.1s;">
+        <div class="info-card-label">Personal Investing</div>
+        <div class="info-card-title">ETFs, Mutual Funds &amp; Equities</div>
+        <div class="info-card-text">Actively learning how markets and funds work through hands-on investing.</div>
+      </div>
+      <div class="info-card reveal" style="transition-delay:0.15s;">
+        <div class="info-card-label">Recognition</div>
+        <div class="info-card-title">Star of the Quarter · 2×</div>
+        <div class="info-card-text">Q1 2025 and Q3 2026, for cross-team impact and streamlining operations.</div>
       </div>
     </div>
   </div>
@@ -476,15 +528,17 @@
     <div class="cs-banner-header">
       <div class="cs-label">Product Framework · Conceptual</div>
       <h3 class="cs-title">Next-Gen Retirement Services Fiduciary Platform</h3>
-      <p class="cs-desc">An end-to-end PM execution framework covering market study, product architecture, PRD, and technical specifications for a multi-tenant fiduciary platform serving recordkeepers, advisors, and participants.</p>
+      <p class="cs-desc">An end-to-end product framework covering market study, PRD, user flows, wireframes and prototype, architecture and technical specifications for a multi-tenant fiduciary platform serving recordkeepers, advisors and fiduciaries.</p>
     </div>
     <div class="cs-index">
       <span class="cs-index-chip">Market Opportunity Analysis</span>
+      <span class="cs-index-chip">TAM / SAM / SOM Sizing</span>
       <span class="cs-index-chip">Problem Statement</span>
       <span class="cs-index-chip">User Personas</span>
       <span class="cs-index-chip">User Stories</span>
       <span class="cs-index-chip">Product Requirements Document (PRD)</span>
       <span class="cs-index-chip">User Flow Diagrams</span>
+      <span class="cs-index-chip">Wireframes &amp; Figma Prototype</span>
       <span class="cs-index-chip">System Architecture</span>
       <span class="cs-index-chip">Technical Specifications</span>
       <span class="cs-index-chip">API Design</span>
@@ -494,7 +548,7 @@
       <span class="cs-index-chip">MVP Release Notes</span>
     </div>
     <div class="cs-cta-bar">
-      <span class="cs-cta-note">Independent product exercise, built end-to-end to demonstrate PM thinking — not a shipped product.</span>
+      <span class="cs-cta-note">Conceptual product framework · Not a live product.</span>
       <a href="casestudy.html" class="cs-link">Read Full Case Study →</a>
     </div>
   </div>
@@ -506,7 +560,7 @@
     <div class="section-label">Get in Touch</div>
     <h2 class="section-title">Contact</h2>
     <div class="section-divider"></div>
-    <p style="color:#CBD5E1;font-size:1rem;line-height:1.75;">Open to global hybrid opportunities and relocation-ready. If you're building a team around product-led operations or data-driven execution — let's talk.</p>
+    <p style="color:#CBD5E1;font-size:1rem;line-height:1.75;">Open to global roles across fintech, wealth and retirement technology — spanning operations, analysis and product. Relocation ready; visa sponsorship required.</p>
     <div class="contact-grid reveal">
       <div class="contact-card">
         <div class="contact-card-label">📍 Location</div>
@@ -530,8 +584,8 @@
 
 <footer>
   <div class="footer-name">Niraj<span>.</span> Devale</div>
-  <div class="footer-note">Product Operations Analyst · Financial Services</div>
-  <div class="footer-note">Navi Mumbai · Open to Global Hybrid Roles</div>
+  <div class="footer-note">Senior Operations Analyst · Wealth &amp; Retirement Technology</div>
+  <div class="footer-note">Navi Mumbai · Open to Global Roles</div>
 </footer>
 
 <script>
